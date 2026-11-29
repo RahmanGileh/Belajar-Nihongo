@@ -1,0 +1,30 @@
+name: Auto Release
+
+# Otomatis bikin Release di GitHub setiap kali file .apk di repo ini diperbarui.
+# Cara pakai: ganti Belajar-Nihongo.apk dengan versi baru, commit, lalu push.
+on:
+  push:
+    branches: [main]
+    paths: ['*.apk']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buat release dan lampirkan APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          APK=$(ls *.apk 2>/dev/null | head -n 1)
+          if [ -z "$APK" ]; then echo "Tidak ada file .apk di repo"; exit 1; fi
+          TAG="v1.0.${{ github.run_number }}"
+          gh release create "$TAG" "$APK" \
+            --title "Belajar Nihongo $TAG" \
+            --notes "Rilis otomatis dari commit ${GITHUB_SHA::7}" \
+            --target "$GITHUB_SHA"
