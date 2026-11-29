@@ -7,7 +7,6 @@ Web belajar bahasa Jepang level **N5 → N3** dalam satu file HTML. Isinya: kana
 - Latihan menulis kana: tulisan dirapikan otomatis, lalu diberi **skor kemiripan** dan bintang
 - Kosakata baru: hewan, makanan, tempat, kata sifat, cuaca, kata kerja tambahan, kata N4 dan N3
 - Bab survival baru: di stasiun, belanja, dan keadaan darurat
-- Ketuk kartu kata atau baris romaji untuk mendengar pengucapannya (suara perempuan, offline)
 - Animasi transisi slide yang lebih halus
 
 ## 📱 Unduh
