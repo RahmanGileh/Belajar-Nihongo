@@ -2,6 +2,14 @@
 
 Web belajar bahasa Jepang level **N5 → N3** dalam satu file HTML. Isinya: kana + latihan menulis (dengan tulisan yang otomatis dirapikan), kosakata, pola kalimat, kanji, survival di Jepang, dan kuis. Bisa dibuka langsung di browser HP atau dipasang sebagai APK.
 
+## ✨ Yang baru di v1.3
+
+- Latihan menulis kana: tulisan dirapikan otomatis, lalu diberi **skor kemiripan** dan bintang
+- Kosakata baru: hewan, makanan, tempat, kata sifat, cuaca, kata kerja tambahan, kata N4 dan N3
+- Bab survival baru: di stasiun, belanja, dan keadaan darurat
+- Ketuk kartu kata atau baris romaji untuk mendengar pengucapannya (suara perempuan, offline)
+- Animasi transisi slide yang lebih halus
+
 ## 📱 Unduh
 
 Ambil APK terbaru di tab **Releases**. Rilis dibuat otomatis oleh GitHub Actions setiap file `VERSION` atau APK diperbarui.
@@ -27,7 +35,10 @@ Kalau kamu juga belajar dari HP yang seadanya, sabar saja. Hasilnya tetap bisa d
 
 - `belajar-jepang.html`: file utama (sama dengan `index.html`, supaya bisa dipakai di GitHub Pages)
 - `Belajar-Nihongo.apk`: aplikasi Android
+- `LICENSE`: Lisensi MIT
 - `VERSION`: nomor versi untuk rilis otomatis
 - `.github/workflows/release.yml`: pembuat rilis otomatis
 
-©2026 All Rights Reserved
+## 📄 Lisensi
+
+Dirilis dengan [Lisensi MIT](LICENSE).
