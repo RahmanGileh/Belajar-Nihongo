@@ -2,12 +2,12 @@
 
 Web belajar bahasa Jepang level **N5 → N3** dalam satu file HTML. Isinya: kana + latihan menulis (dengan tulisan yang otomatis dirapikan), kosakata, pola kalimat, kanji, survival di Jepang, dan kuis. Bisa dibuka langsung di browser HP atau dipasang sebagai APK.
 
-## ✨ Yang baru di v1.3
+## ✨ Yang baru di v1.4
 
-- Latihan menulis kana: tulisan dirapikan otomatis, lalu diberi **skor kemiripan** dan bintang
-- Kosakata baru: hewan, makanan, tempat, kata sifat, cuaca, kata kerja tambahan, kata N4 dan N3
-- Bab survival baru: di stasiun, belanja, dan keadaan darurat
-- Animasi transisi slide yang lebih halus
+- **Suara AI kana lebih halus**: formant synthesis diperhalus (serangan lembut, pitch natural, noise lebih bersih) untuk hiragana & katakana
+- **Bentuk tulisan kana lebih pas**: contoh samar lebih jelas, penyesuaian ukuran & proporsi goresan lebih natural, skor kemiripan sedikit lebih toleran
+- **Kosakata diperluas**: hewan, makanan, tempat, kata sifat, N3 abstract nouns, plus kategori baru (arah & posisi, perasaan, transportasi, pekerjaan, kata kerja N4–N3)
+- Materi N5 → N3 tetap utuh + tambahan kata untuk latihan mandiri
 
 ## 📱 Unduh
 
